@@ -1,0 +1,1 @@
+import{L as e,_ as t,y as n}from"../chunks/CSVbNII3.js";var r=n(`<h1>Great Conversations</h1> <p>A club at Georgia Tech discussing science, philosophy and psychology.</p> <p>Meetings at 6:30 every Thursday in Skiles 317!</p>`,1);function i(n){var i=r();e(4),t(n,i)}export{i as component};

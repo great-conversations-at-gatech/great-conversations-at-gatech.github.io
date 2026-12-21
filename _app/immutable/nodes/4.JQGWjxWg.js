@@ -1,0 +1,1 @@
+import{C as e,N as t,P as n,R as r,S as i,_ as a,h as o,k as s,s as c,w as l,y as u}from"../chunks/CSVbNII3.js";var d=u(`<h1> </h1> <p> </p> <article></article>`,1);function f(u,f){n(f,!0);var p=d(),m=i(p),h=e(m,!0),g=l(m,2),_=e(g,!0),v=l(g,2);c(v,()=>f.data.html,!0),r(v),s(()=>{o(h,f.data.title),o(_,f.data.author)}),a(u,p),t()}export{f as component};
